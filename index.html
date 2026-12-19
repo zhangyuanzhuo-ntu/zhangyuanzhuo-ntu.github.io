@@ -116,7 +116,13 @@
       font-size: 14px;
     }
 
+    #xiangqi-robot .work-media video {
+      object-fit: contain;
+      background: white;
+    }
+
     @media (max-width: 700px) {
+      #xiangqi-robot .work-media { flex-basis: auto; }
       body { padding: 18px; }
 
       .header,
@@ -248,20 +254,25 @@
   </div>
 </div>
 
-<div class="work-item">
+<div class="work-item" id="xiangqi-robot">
   <div class="work-media">
-    <div class="placeholder">Project image / video</div>
+    <video autoplay muted loop playsinline controls preload="metadata"
+           width="960" height="540" poster="media/xiangqi-poster.jpg"
+           aria-label="Xiangqi piece detection, DOBOT arm design and kinematics">
+      <source src="media/xiangqi-robot.mp4" type="video/mp4">
+      <a href="media/xiangqi-robot.mp4">Watch the Xiangqi robot video</a>
+    </video>
   </div>
 
   <div class="work-info">
-    <div class="work-title">A Vision-Based Chess Robot</div>
-
+    <div class="work-title">A Vision-Based Chinese Chess Robot</div>
     <div class="work-links">
-      <a href="#" target="_blank">GitHub</a>
+      <a href="media/xiangqi-robot.mp4" target="_blank" rel="noopener">Video</a>
     </div>
-
     <div class="work-desc">
-      Vision-based robotic manipulation for automated chess perception and move execution.
+      OpenCV locates Xiangqi pieces using Hough circle detection. A support vector machine (SVM)
+      trained with scikit-learn (sklearn) identifies each piece from its Hu moments.
+      A Python controller sends the player’s moves via ROS to a DOBOT Magician arm with a suction gripper.
     </div>
   </div>
 </div>
