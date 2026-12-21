@@ -116,12 +116,14 @@
       font-size: 14px;
     }
 
+    #so101-act .work-media video,
     #xiangqi-robot .work-media video {
       object-fit: contain;
       background: white;
     }
 
     @media (max-width: 700px) {
+      #so101-act .work-media,
       #xiangqi-robot .work-media { flex-basis: auto; }
       body { padding: 18px; }
 
@@ -234,6 +236,30 @@
 
 
 <h2 id="projects">Projects</h2>
+
+<div class="work-item" id="so101-act">
+  <div class="work-media">
+    <video autoplay muted loop playsinline controls preload="metadata"
+           width="768" height="432" poster="media/so101-poster.jpg"
+           aria-label="LeRobot SO-101 setup, teleoperation data and autonomous block grasping with ACT">
+      <source src="media/so101-act.mp4" type="video/mp4">
+      <a href="media/so101-act.mp4">Watch the SO-101 demonstration</a>
+    </video>
+  </div>
+
+  <div class="work-info">
+    <div class="work-title">Autonomous Block Grasping with ACT on the LeRobot SO-101</div>
+    <div class="work-links">
+      <a href="media/so101-act.mp4" target="_blank" rel="noopener">Video</a>
+    </div>
+    <div class="work-desc">
+      We recorded teleoperated demonstrations using two Hikvision RGB cameras, one above the
+      SO-101 follower arm and one in front of it. We reimplemented Action Chunking with Transformers (ACT),
+      an imitation learning method also used in Mobile ALOHA. Trained on both camera views and
+      joint data, the policy guides the arm to pick up a block and place it in a box autonomously.
+    </div>
+  </div>
+</div>
 
 <div class="work-item">
   <div class="work-media">
