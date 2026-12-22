@@ -111,6 +111,29 @@
       background: white;
     }
 
+    .award-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .award-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 1.25em;
+      padding: 0.55em 0;
+      line-height: 1.45;
+    }
+
+    .award-list time {
+      flex: 0 0 4ch;
+      color: #555;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .award-list li + li {
+      border-top: 1px solid #e8e8e8;
+    }
+
     @media (max-width: 700px) {
       #openvla .work-media {
         height: min(400px, 65vh);
@@ -154,7 +177,8 @@
       <a href="#research">Research</a> |
       <a href="#education">Education</a> |
       <a href="#publications">Publications</a> |
-      <a href="#projects">Projects</a>
+      <a href="#projects">Projects</a> |
+      <a href="#awards">Awards</a>
     </div>
 
     <p>
@@ -333,6 +357,46 @@
     </div>
   </div>
 </div>
+
+<h2 id="awards">Awards</h2>
+<ul class="award-list">
+  <li>
+    <a href="awards/2025-origami-robot.webp" target="_blank" rel="noopener noreferrer">
+      <time datetime="2025">2025</time>
+      <span><strong>Outstanding Project Award</strong> — Rigid Origami Robot, SUSTech Undergraduate Innovation Training Program</span>
+    </a>
+  </li>
+  <li>
+    <a href="awards/2023-cumcm.png" target="_blank" rel="noopener noreferrer">
+      <time datetime="2023">2023</time>
+      <span><strong>National Second Prize</strong> — China Undergraduate Mathematical Contest in Modeling (CUMCM)</span>
+    </a>
+  </li>
+  <li>
+    <a href="awards/2022-cupt.png" target="_blank" rel="noopener noreferrer">
+      <time datetime="2022">2022</time>
+      <span><strong>Third Prize</strong> — China Undergraduate Physics Tournament (CUPT), Central South Region</span>
+    </a>
+  </li>
+  <li>
+    <a href="awards/2022-sdg-open-hack-award.webp" target="_blank" rel="noopener noreferrer">
+      <time datetime="2022">2022</time>
+      <span><strong>Most Investable Project Award (Team)</strong> — SUSTech SDG Open Hack</span>
+    </a>
+  </li>
+  <li>
+    <a href="awards/2022-sdg-open-hack-participation.webp" target="_blank" rel="noopener noreferrer">
+      <time datetime="2022">2022</time>
+      <span><strong>Certificate of Participation</strong> — SUSTech SDG Open Hack</span>
+    </a>
+  </li>
+  <li>
+    <a href="awards/2020-physics-olympiad.webp" target="_blank" rel="noopener noreferrer">
+      <time datetime="2020">2020</time>
+      <span><strong>First Prize</strong> — 37th Chinese Physics Olympiad, Provincial Round</span>
+    </a>
+  </li>
+</ul>
 
 </body>
 </html>
