@@ -104,6 +104,11 @@
       margin-top: 7px;
     }
 
+    .publication-image img { object-fit: contain; }
+    .publication-content p { margin: 4px 0; }
+    .publication-content .work-title { display: block; }
+    #icarcv-2026 .work-title { margin-top: 0; }
+
     #openvla .work-media { height: 192px; }
 
     .work-media video {
@@ -216,25 +221,25 @@
 
 <h2 id="publications">Publications</h2>
 
-<div class="publication">
+<div class="publication work-item">
 
-  <div class="publication-image">
+  <div class="publication-image work-media">
     <img src="CAPE.gif"
          alt="CAPE-DiffLoco quadruped locomotion">
   </div>
 
-  <div class="publication-content">
+  <div class="publication-content work-info">
 
-    <strong>
+    <strong class="work-title">
       CAPE-DiffLoco: Contact-Aware Predictive Embedding
       for Differentiable Quadruped Locomotion
     </strong>
 
     <p>
-      Yuanzhuo Zhang,Noel Quah, Li King Ho Holden
+      <strong>Yuanzhuo Zhang</strong>, Noel Quah, Li King Ho Holden
     </p>
 
-    <p>
+    <p class="work-meta">
       AAAI 2027
     </p>
 
@@ -243,7 +248,7 @@
       <a href="https://github.com/zhangyuanzhuo-ntu/CAPE-DiffLoco" target="_blank" rel="noopener">GitHub</a>
     </p>
 
-    <p class="publication-description">
+    <p class="publication-description work-desc">
       Contact-aware predictive embedding and differentiable
       simulation for robust quadruped locomotion.
     </p>
@@ -252,6 +257,34 @@
 
 </div>
 
+<article class="work-item" id="icarcv-2026" aria-labelledby="icarcv-2026-title">
+  <div class="work-media">
+    <video autoplay muted loop playsinline controls preload="metadata"
+           width="1280" height="720" poster="media/icarcv-2026-poster.jpg"
+           aria-label="Visual abstract showing the Unitree Go1 climbing stairs, the stabilization layer and the results">
+      <source src="media/icarcv-2026.mp4" type="video/mp4">
+      <a href="media/icarcv-2026.mp4">Watch the video abstract</a>
+    </video>
+  </div>
+
+  <div class="work-info">
+    <h3 class="work-title" id="icarcv-2026-title">A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion</h3>
+    <div>
+      <strong>Yuanzhuo Zhang</strong>, Tan Kai Noel Quah, Yuanshuo Zhang, Han Boon Siew,
+      Li King Ho Holden<sup title="Corresponding author">*</sup>
+    </div>
+    <div class="work-meta">ICARCV 2026 · <time datetime="2026-11">November 2026</time></div>
+    <div class="work-links">
+      <a href="papers/icarcv-2026.pdf" target="_blank" rel="noopener">Paper (PDF)</a> |
+      <a href="media/icarcv-2026.mp4" target="_blank" rel="noopener">Video (16 s)</a>
+    </div>
+    <div class="work-desc">
+      The Unitree Go1 climbs stairs without vision by using body and joint motion to predict which feet
+      will support it next. On a single indoor staircase, adding a differentiable stabilization layer
+      raised the ascent success rate from 90.5% to 93.7% and shortened recovery time after a push by 18.2%.
+    </div>
+  </div>
+</article>
 
 <h2 id="projects">Projects</h2>
 
