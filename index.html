@@ -119,6 +119,13 @@
       margin-top: 8px;
     }
 
+    .work-dates {
+      color: #555;
+      font-size: 0.95rem;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 4px;
+    }
+
     .work-links {
       margin-top: 2px;
     }
@@ -131,8 +138,10 @@
     .publication-image img { object-fit: contain; }
     .publication-content p { margin: 4px 0; }
     .publication-content .work-title { display: block; }
-    #icarcv-2026 .work-title { margin-top: 0; }
+    #icarcv-2026 .work-title,
+    #agibot-x1 .work-title { margin-top: 0; }
 
+    #agibot-x1 .work-media { height: 232px; }
     #openvla .work-media { height: 192px; }
 
     .work-media video {
@@ -164,6 +173,7 @@
     }
 
     @media (max-width: 700px) {
+      #agibot-x1 .work-media,
       #openvla .work-media {
         height: min(400px, 65vh);
         aspect-ratio: auto;
@@ -323,6 +333,32 @@
 
 <h2 id="projects">Projects</h2>
 
+<article class="work-item" id="agibot-x1" aria-labelledby="agibot-x1-title">
+  <div class="work-media">
+    <video autoplay muted loop playsinline controls preload="metadata"
+           width="540" height="960" poster="media/agibot-x1-poster.jpg"
+           aria-label="AgiBot Lingxi X1 walking with a safety harness, followed by an upper-body motion demonstration">
+      <source src="media/agibot-x1.mp4" type="video/mp4">
+      <a href="media/agibot-x1.mp4">Watch the Lingxi X1 demonstration</a>
+    </video>
+  </div>
+
+  <div class="work-info">
+    <h3 class="work-title" id="agibot-x1-title">Reinforcement Learning for Humanoid Control on the AgiBot Lingxi X1</h3>
+    <div class="work-dates"><time datetime="2025-12">Dec 2025</time> – <time datetime="2026-01">Jan 2026</time></div>
+    <div class="work-links">
+      <a href="media/agibot-x1.mp4" target="_blank" rel="noopener">Video (18.8 s)</a>
+    </div>
+    <div class="work-desc">
+      During my internship, I adapted a reinforcement learning policy for bipedal walking and tested
+      it in MuJoCo on a workstation with an NVIDIA GeForce RTX 4090. I tuned the controller to
+      stabilize the robot’s gait, help it regain balance and smooth out its movements.
+      I then helped transfer the policy to the physical X1, integrate the control system and test
+      walking and upper-body motions for live demonstrations at a trade show.
+    </div>
+  </div>
+</article>
+
 <div class="work-item" id="openvla">
   <div class="work-media">
     <video autoplay muted loop playsinline controls preload="metadata"
@@ -335,6 +371,7 @@
 
   <div class="work-info">
     <div class="work-title">Robotic Pen Grasping with OpenVLA</div>
+    <div class="work-dates"><time datetime="2025-03">Mar 2025</time> – <time datetime="2025-06">Jun 2025</time></div>
     <div class="work-links">
       <a href="media/openvla.mp4" target="_blank" rel="noopener">Video (2.6× speed)</a> |
       <a href="https://github.com/openvla/openvla" target="_blank" rel="noopener">GitHub (OpenVLA reference)</a>
@@ -361,6 +398,7 @@
 
   <div class="work-info">
     <div class="work-title">Autonomous Block Grasping with ACT on the LeRobot SO-101</div>
+    <div class="work-dates"><time datetime="2025-12">Dec 2025</time> – <time datetime="2026-01">Jan 2026</time></div>
     <div class="work-links">
       <a href="media/so101-act.mp4" target="_blank" rel="noopener">Video</a> |
       GitHub references (<a href="https://github.com/tonyzhaozh/act" target="_blank" rel="noopener">ACT</a>,
@@ -387,6 +425,7 @@
 
   <div class="work-info">
     <div class="work-title">Embodied Intelligence Vehicle SLAM Mapping</div>
+    <div class="work-dates"><time datetime="2024-09">Sep 2024</time> – <time datetime="2025-03">Mar 2025</time></div>
     <div class="work-links">
       <a href="media/vehicle-slam.mp4" target="_blank" rel="noopener">Video</a> |
       <a href="https://github.com/ROBOTIS-GIT/turtlebot3" target="_blank" rel="noopener">GitHub (TurtleBot3 reference)</a>
