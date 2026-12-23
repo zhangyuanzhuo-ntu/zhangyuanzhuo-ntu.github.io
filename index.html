@@ -55,6 +55,30 @@
       font-weight: bold;
     }
 
+    .education-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .education-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1em;
+      margin: 0.6em 0;
+    }
+
+    .study-dates {
+      color: #555;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (max-width: 760px) {
+      .education-list li { display: block; }
+      .study-dates { display: block; }
+    }
+
     /* Publication / project cards */
     .work-item {
       display: flex;
@@ -213,9 +237,19 @@
 </ul>
 
 <h2 id="education">Education</h2>
-<ul>
-  <li>M.A.E., Robotics / Nanyang Technological University, Singapore</li>
-  <li>B.E., Automation, Southern University of Science and Technology</li>
+<ul class="education-list">
+  <li>
+    <span><strong>Nanyang Technological University, Singapore</strong> · M.A.E., Robotics</span>
+    <span class="study-dates"><time datetime="2025-08">Aug 2025</time> – <time datetime="2027-01">Jan 2027</time></span>
+  </li>
+  <li>
+    <span><strong>Southern University of Science and Technology</strong> · B.E., Automation</span>
+    <span class="study-dates"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-06">Jun 2025</time></span>
+  </li>
+  <li>
+    <span><strong>Hefei 168 Senior High School</strong></span>
+    <span class="study-dates"><time datetime="2018">2018</time> – <time datetime="2021">2021</time></span>
+  </li>
 </ul>
 
 
