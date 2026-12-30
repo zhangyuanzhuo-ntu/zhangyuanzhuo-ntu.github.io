@@ -171,8 +171,8 @@
       for(const path of paths)files[path]=await collect(path);
       files['content.js']=fflate.strToU8('window.CAPE = '+JSON.stringify(data,null,2)+';\n');
       const html=fflate.strFromU8(files['index.html'])
-        .replace(/<title>.*?<\/title>/,()=>'<title>'+esc(data.brand+' '+data.subtitle)+'</title>')
-        .replace(/<meta name="description"[^>]*>/,()=>'<meta name="description" content="'+esc(data.title)+'">');
+        .replace(/<title>.*?<\/title>/,()=>'<title>'+esc(data.title || (data.brand+' '+data.subtitle))+'</title>')
+        .replace(/<meta name="description"[^>]*>/,()=>'<meta name="description" content="'+esc(data.sections.find(s=>s.id==='overview')?.text.split('\n')[0]||data.title)+'">');
       files['index.html']=fflate.strToU8(html);
       const archive=new Blob([fflate.zipSync(files,{level:0})],{type:'application/zip'});
       const link=el('a',panel);link.href=URL.createObjectURL(archive);link.download='CAPE-DiffLocomotion.zip';

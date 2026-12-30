@@ -24,12 +24,12 @@
 
 ## 素材与说明
 
-- 英文项目名和方法设定依据项目仓库 https://github.com/zhangyuanzhuo-ntu/CAPE-DiffLoco 。作者顺序依据项目原有主页。BibTeX 为项目引用草稿，正式发表时请更新论文信息。
-- media/full.mp4 为原 CAPE.gif 的视频转码，保留原字幕和图表。草地、室外台阶、室内楼梯和斜坡片段均裁剪自该动图。原素材为 490×240、10 fps，剪辑后部分边缘被裁切。新架构图和六组数据图与论文配套。
+- 英文项目名和方法设定依据项目仓库 https://github.com/zhangyuanzhuo-ntu/CAPE-DiffLoco 。论文标题、作者顺序、摘要与引用信息依据项目页 Paper 所链接的十页稿。
+- media/full.mp4 为原 CAPE.gif 的视频转码，保留原字幕和图表。草地、室外台阶、室内楼梯和斜坡片段均裁剪自该动图。原素材为 490×240、10 fps，剪辑后部分边缘被裁切。架构图和六组数据图展示独立的降阶模型实验。
 - Failure cases 收录了 Go1 在室内楼梯滑退、在高草中向前翻倒及在金属楼梯上侧摔的三段实拍。草地视频自带半速回放。这些视频用于展示单次试验，不能据此计算失败率。网页内置的离线 ZIP 使用相同时长的压缩版视频。
 - 首屏为原创三维步态示意动画，使用 Unitree Go1 几何模型、逆运动学和程序生成的地形。橙色落点与时序仅用于演示，不能作为策略性能数据。模型来源为 https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go1 ，授权说明见 media/Go1-LICENSE.txt。
 - 交互参考 https://agentic-wam.github.io/ 。字体为 Source Serif 4、Inter，授权文件在 fonts/ 中。ZIP 打包使用 fflate，许可证见 fflate-LICENSE.txt。
 
 ## 研究数据
 
-CAPE-DiffLoco.pdf 为八页英文稿。media/timing-logs.zip 收录降阶仿真 CSV 和局部梯度检查。media/seed_summary.csv 按种子汇总。延迟交互表使用 content.js 的 timingData，单位为毫秒。若替换实验结果，请同步重算各延迟的五种子均值。页面保留原项目作者顺序，论文为匿名稿。
+CAPE-DiffLoco.pdf 为十页英文论文《CAPE-DiffLoco: Extending Quadruped Locomotion to Diverse Terrains via Differentiable Simulation》。media/timing-logs.zip 收录降阶仿真 CSV 和局部梯度检查。media/seed_summary.csv 按种子汇总。延迟交互表使用 content.js 的 timingData，单位为毫秒。若替换实验结果，请同步重算各延迟的五种子均值。

@@ -277,7 +277,7 @@ function renderPage(data){
   const {signal}=life;
   const {hero,brand,subtitle,sections}=data;
   const hasVideo=hero.type==='video';
-  document.title=brand+' '+subtitle;
+  document.title=data.title || (brand+' '+subtitle);
   const root=$('#site');
   const logo='<img src="mark.svg" alt="">'+esc(brand);
   const outline=[{id:'project',title:'Overview'},...sections];
